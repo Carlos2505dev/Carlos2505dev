@@ -6,9 +6,10 @@
 
 </div>
 
-- 💻 Desenvolvedor Full‑Stack: crio produtos digitais escaláveis e de alta performance, focando em experiência do usuário e **resultados mensuráveis para o negócio**.
-- 📚 Estudante de Engenharia da Computação (Unijorge) e **Desenvolvedor Web & Mobile**, entrego soluções em produção com foco em performance, qualidade e prazo.
-- ⭐ Experiência prática em aplicações web e mobile: integrações com APIs, autenticação, bancos de dados e arquitetura de interfaces.
+- 💻 Desenvolvedor Full-Stack com foco em aplicações web e mobile, entregando soluções em produção com qualidade e **resultados mensuráveis para o negócio**.
+- 📚 Estudante de Engenharia da Computação na Unijorge e desenvolvedor com projetos já publicados em produção.
+- ⭐ Trabalho no dia a dia com integrações APIs, autenticação, bancos de dados, arquitetura de software e interfaces.
+- 🌐 Veja mais dos meus projetos no meu [Web Portfólio](https://carlosnetodev.vercel.app/).
 
 <div align="left">
 </div>
@@ -25,16 +26,20 @@
 ![Next.js](https://skillicons.dev/icons?i=nextjs)
 ![Vite](https://skillicons.dev/icons?i=vite)
 ![Tailwind CSS](https://skillicons.dev/icons?i=tailwindcss)
-![React Native](https://skillicons.dev/icons?i=react) 
+![React Native](https://skillicons.dev/icons?i=react)
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/expo.png" alt="Expo" width="45" height="45" style="filter: brightness(0) invert(1);" />
+![Figma](https://skillicons.dev/icons?i=figma)
 ![Supabase](https://skillicons.dev/icons?i=supabase)
+![Firebase](https://skillicons.dev/icons?i=firebase)
 ![PostgreSQL](https://skillicons.dev/icons?i=postgresql)
 ![MySQL](https://skillicons.dev/icons?i=mysql)
-![Figma](https://skillicons.dev/icons?i=figma)
 ![Git](https://skillicons.dev/icons?i=git)
 ![GitHub](https://skillicons.dev/icons?i=github)
+![Java](https://skillicons.dev/icons?i=java)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Jest](https://skillicons.dev/icons?i=jest)
+<img src="https://cdn.simpleicons.org/revenuecat/F25A5A" alt="RevenueCat" width="45" height="45" />
 ![VSCode](https://skillicons.dev/icons?i=vscode)
-![Replit](https://skillicons.dev/icons?i=replit)
 
 <br/>
 
@@ -43,20 +48,20 @@
 <table width="100%" cellpadding="8" cellspacing="0">
   <tr>
     <td width="48%" valign="top">
-      <h3 align="center">Web Portfólio</h3>
-      <a href="https://github.com/Carlos2505dev/webportfolio-Carlos" target="_blank">
-        <img src="./webportfolio.jpeg" alt="Web Portfólio" width="92%" />
+      <h3 align="center">ChurchCora</h3>
+      <a href="https://churchcora.com.br/" target="_blank">
+        <img src="./churchcora.png" alt="ChurchCora" width="92%" />
       </a>
-      <p>Portfólio otimizado para performance e SEO, projetado para mostrar estudos de caso claros, resultados mensuráveis e uma experiência de navegação rápida.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vercel</code></p>
-      <p align="center"><a href="https://carlosnetodev.vercel.app/" target="_blank"><strong>🔗 Ver Portfólio Completo</strong></a> · <a href="https://github.com/Carlos2505dev/webportfolio-Carlos"><strong>📂 Repositório</strong></a></p>
+      <p>Sistema para gestão e comunicação de igrejas, com controle de membros, eventos, finanças e ministérios. <font color="#8aed13"><em>O código-fonte é propriedade da InoveTech e não está disponível publicamente.</em></font></p>
+      <p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code></p>
+      <p align="center"><a href="https://churchcora.com.br/" target="_blank"><strong>🔗 Ver site no ar</strong></a></p>
     </td>
     <td width="48%" valign="top">
       <h3 align="center">Rios do Espírito</h3>
       <a href="https://conferenciariosdoespirito.vercel.app/" target="_blank">
         <img src="./riosdoespirito.jpeg" alt="Rios do Espirito" width="92%" />
       </a>
-      <p>Landing page de alta conversão para a conferência Rios do Espírito, focada em captação de inscritos, apresentação de palestrantes e informação clara sobre programação e inscrição.</p>
+      <p>Página de divulgação e inscrição para a conferência Rios do Espírito, reunindo programação, palestrantes e informações do evento.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vite</code></p>
       <p align="center"><a href="https://conferenciariosdoespirito.vercel.app/"><strong>🔗 Ver site no ar</strong></a> · <a href="https://github.com/Carlos2505dev/rios-do-espirito-lp"><strong>📂 Repositório</strong></a></p>
     </td>
@@ -67,7 +72,7 @@
       <a href="https://vectorlearn-murex.vercel.app/" target="_blank">
         <img src="./vectorlearn.jpeg" alt="Vector Learn" width="92%" />
       </a>
-      <p>Plataforma educacional com simuladores 3D e exercícios interativos que tornam o aprendizado de vetores e análise espacial prático, visual e orientado a projetos.</p>
+      <p>Plataforma de ensino com simuladores 3D e exercícios interativos para praticar vetores e análise espacial.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Three.js</code></p>
       <p align="center"><a href="https://vectorslearn.vercel.app/" target="_blank"><strong>🔗 Ver a plataforma no ar</strong></a> · <a href="https://github.com/Carlos2505dev/Vector-Learn"><strong>📂 Repositório</strong></a></p>
     </td>
@@ -76,7 +81,7 @@
       <a href="#" target="_blank">
         <img src="./meumana.jpeg" alt="Meu Maná" width="92%" />
       </a>
-      <p>Aplicativo cristão multiplataforma para organizar disciplinas espirituais: planos de leitura, lembretes diários, registro de orações e reflexões, e progresso pessoal com notificações. <em>O código-fonte é propriedade da InoveTech e não está disponível publicamente.</em>
+      <p>Aplicativo religioso para acompanhar rotinas espirituais, com planos de leitura, lembretes diários, registro de orações e notificações. <font color="#8aed13"><em>O código-fonte é propriedade da InoveTech e não está disponível publicamente.</em></font>
       </p>
       <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
       <p align="center"><a href="#" target="_blank"><strong>🔗 Ver o aplicativo no ar</strong></a></p>
